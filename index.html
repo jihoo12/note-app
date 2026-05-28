@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>note</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+
+<body>
+  <div id="app-container">
+    <!-- Sidebar for navigation and actions -->
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <h2>My Notes</h2>
+        <button id="new-note-btn" title="Create new note">+</button>
+      </div>
+      <nav id="notes-list">
+        <!-- Notes links will be dynamically injected here -->
+        <div class="note-item active">untitled</div>
+      </nav>
+    </aside>
+
+    <!-- Main Workspace Page -->
+    <main id="panel">
+      <div class="editor-header">
+        <div class="editor-tab active" id="current-tab-title">untitled</div>
+      </div>
+      
+      <textarea id="note" placeholder="## Start writing markdown..."></textarea>
+      <div id="output" style="display: none;"></div>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
